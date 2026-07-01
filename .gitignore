@@ -1,0 +1,7 @@
+node_modules/
+.claude/
+.playwright-mcp/
+*.pptx
+*.png
+package.json
+package-lock.json
